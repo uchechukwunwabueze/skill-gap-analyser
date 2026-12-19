@@ -1,0 +1,8 @@
+# One skill per line (or comma separated). Edit this to match you.
+java
+python
+javascript
+oracle
+sql
+git
+react
